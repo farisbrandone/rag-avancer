@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tubes : questions au catalogue</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script defer src="vendor/marked.min.js"></script>
+  <script defer src="vendor/purify.min.js"></script>
+  <script defer src="vendor/katex.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <span class="tab" aria-hidden="true">1</span>
+    <div class="title"><strong>Tubes</strong> <em>Piping Equipment 2001</em></div>
+    <span id="status" class="status" role="status" data-state="loading">Démarrage du moteur</span>
+    <button id="theme" class="quiet" type="button">Thème sombre</button>
+    <button id="reset" class="quiet" type="button" hidden>Effacer la discussion</button>
+  </header>
+
+  <main id="layout">
+    <section class="chat" aria-label="Discussion">
+      <div id="scroll" class="scroll">
+        <div id="welcome" class="welcome">
+          <h1>Que cherchez-vous dans le chapitre Tubes ?</h1>
+          <p>Posez une question sur les normes ASTM, API 5L ou API 5CT. Chaque réponse montre les pages du catalogue dont elle est tirée.</p>
+          <ul id="suggestions" class="suggestions"></ul>
+        </div>
+        <div id="thread" class="thread"></div>
+      </div>
+      <form id="composer" class="composer">
+        <label class="sr" for="question">Votre question</label>
+        <textarea id="question" rows="1" maxlength="1000" placeholder="Posez votre question…"></textarea>
+        <button id="send" type="submit" disabled>Envoyer</button>
+        <p class="hint">Chaque question est traitée séparément : précisez la norme à chaque fois.</p>
+      </form>
+    </section>
+
+    <aside id="viewer" class="viewer" aria-label="Page du catalogue" hidden>
+      <div class="viewer-bar">
+        <button id="prev" class="quiet" type="button" aria-label="Page précédente">←</button>
+        <span id="page-label" class="page-label"></span>
+        <button id="next" class="quiet" type="button" aria-label="Page suivante">→</button>
+        <span class="spacer"></span>
+        <button id="zoom" class="quiet" type="button" aria-pressed="false">Agrandir</button>
+        <a id="open-pdf" class="quiet" target="_blank" rel="noopener">Ouvrir le PDF</a>
+        <button id="close" class="quiet" type="button">Fermer</button>
+      </div>
+      <div id="sheet-scroll" class="sheet-scroll">
+        <div id="sheet" class="sheet">
+          <img id="page-image" alt="">
+          <div id="marks" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div id="excerpts" class="excerpts"></div>
+    </aside>
+  </main>
+</body>
+</html>

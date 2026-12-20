@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Environnement et fichiers générés
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+storage/
+default.sqlite*
+
+# Catalogue sous droit d'auteur : chacun fournit son propre exemplaire
+data/*.pdf
+data/*.PDF
+
+# Textes de publication personnels
+publication/

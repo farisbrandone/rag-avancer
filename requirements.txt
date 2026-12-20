@@ -1,0 +1,21 @@
+llama-index>=0.14,<0.15
+llama-index-llms-openai-like>=0.8
+llama-index-embeddings-huggingface>=0.8
+llama-index-readers-file
+llama-index-readers-docling>=0.5
+docling>=2.100,<3
+sentence-transformers
+pypdf
+cryptography
+trulens-core>=2.16,<3
+trulens-apps-llamaindex>=2.16,<3
+trulens-providers-openai>=2.16,<3
+trulens-dashboard>=2.16,<3
+python-dotenv
+ipykernel
+
+# Application de chat (backend/ + frontend/)
+starlette>=1.0
+uvicorn>=0.30
+pypdfium2>=5
+httpx
