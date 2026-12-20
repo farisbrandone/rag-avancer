@@ -174,6 +174,5 @@ Les tests n'appellent pas Groq. Celui du surlignage a besoin du catalogue d'orig
 
 **Faris Kouetessa**, ingénieur · [LinkedIn](LIEN_LINKEDIN) · [YouTube](LIEN_YOUTUBE)
 
-L'application de chat a été développée avec l'assistance de Claude Code.
 
 Si ce projet vous aide, une étoile sur le dépôt fait toujours plaisir.
